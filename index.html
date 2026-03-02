@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FoodiesGuide | Accueil</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <span class="brand-icon">🍴</span>
+        <span>
+          <strong>FoodiesGuide</strong>
+          <small data-i18n="brand.tagline">Trouve ton restaurant à Ottawa</small>
+        </span>
+      </a>
+      <div class="header-right">
+        <nav class="main-nav">
+          <a href="index.html" class="active" data-i18n="nav.home">Accueil</a>
+          <a href="restaurants.html" data-i18n="nav.menu">Menu</a>
+          <a href="contact.html" data-i18n="nav.contact">Contact Us</a>
+          <a href="reservation.html" class="nav-cta" data-i18n="nav.orderNow">Order Now</a>
+        </nav>
+        <div class="lang-switch" id="lang-switcher">
+          <button type="button" data-lang="fr">FR</button>
+          <button type="button" data-lang="en">EN</button>
+        </div>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-content container">
+        <h1 data-i18n="home.heroTitle">Découvre les meilleurs restaurants d'Ottawa</h1>
+        <p data-i18n="home.heroSubtitle">Recherche, sélection et réservation en quelques clics</p>
+
+        <form class="search-box" action="restaurants.html" method="get">
+          <input
+            type="text"
+            name="q"
+            placeholder="Rechercher par nom de restaurant ou cuisine..."
+            aria-label="Search"
+            data-i18n-placeholder="home.searchPlaceholder"
+          />
+          <button class="btn btn-dark" type="submit" data-i18n="home.search">Rechercher</button>
+        </form>
+
+        <div class="chips" id="home-filter-chips">
+          <button class="chip" type="button" data-filter="Halal">Halal</button>
+          <button class="chip" type="button" data-filter="Vegan">Vegan</button>
+          <button class="chip" type="button" data-filter="Vegetarian">Vegetarian</button>
+          <button class="chip" type="button" data-filter="Gluten-Free">Gluten-Free</button>
+        </div>
+      </div>
+    </section>
+
+    <main class="container section-space">
+      <h2 class="section-title" data-i18n="home.whyTitle">Pourquoi choisir FoodiesGuide ?</h2>
+
+      <div class="cards-grid">
+        <article class="feature-card">
+          <div class="feature-icon">🍽️</div>
+          <h3 data-i18n="home.feature1Title">Filtres alimentaires</h3>
+          <p data-i18n="home.feature1Text">
+            Trouve facilement des restaurants qui respectent tes préférences:
+            Halal, Vegan, Vegetarian et plus.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">📍</div>
+          <h3 data-i18n="home.feature2Title">Favoris locaux</h3>
+          <p data-i18n="home.feature2Text">
+            Explore des adresses authentiques dans tous les quartiers d'Ottawa,
+            appréciées par les habitants.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">⭐</div>
+          <h3 data-i18n="home.feature3Title">Budget étudiant</h3>
+          <p data-i18n="home.feature3Text">
+            Des options accessibles avec des prix clairs pour les étudiants.
+          </p>
+        </article>
+      </div>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>

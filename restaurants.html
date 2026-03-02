@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FoodiesGuide | Restaurants</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <span class="brand-icon">🍴</span>
+        <span>
+          <strong>FoodiesGuide</strong>
+          <small data-i18n="brand.tagline">Trouve ton restaurant à Ottawa</small>
+        </span>
+      </a>
+      <div class="header-right">
+        <nav class="main-nav">
+          <a href="index.html" data-i18n="nav.home">Accueil</a>
+          <a href="restaurants.html" class="active" data-i18n="nav.menu">Menu</a>
+          <a href="contact.html" data-i18n="nav.contact">Contact Us</a>
+          <a href="reservation.html" class="nav-cta" data-i18n="nav.orderNow">Order Now</a>
+        </nav>
+        <div class="lang-switch" id="lang-switcher">
+          <button type="button" data-lang="fr">FR</button>
+          <button type="button" data-lang="en">EN</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container section-space">
+      <h1 class="section-title" data-i18n="restaurants.title">Menu & Services à Ottawa</h1>
+      <p class="subtle" style="text-align: center; margin-top: -8px; margin-bottom: 24px" data-i18n="restaurants.subtitle">
+        Toutes les adresses disponibles via API + filtres pour réserver facilement.
+      </p>
+
+      <div class="filter-row" id="service-filters">
+        <button class="filter-btn active" type="button" data-service-filter="all" data-i18n="services.filterAll">Tous</button>
+        <button class="filter-btn" type="button" data-service-filter="vegetarian">Végétarien</button>
+        <button class="filter-btn" type="button" data-service-filter="vegan">Vegan</button>
+      </div>
+
+      <section class="services-grid" id="services-grid">
+        <article class="service-card" data-tags="vegan vegetarian">
+          <h3>Green Corporate Lunch</h3>
+          <div class="service-meta">
+            <span data-i18n="services.pricePerPerson">34$ / personne</span>
+            <span data-i18n="services.minGuests">Min 15 invités</span>
+          </div>
+          <p class="mini-note">Plats inclus: 2 bowls vegan, 1 salade, desserts fruités. Portions généreuses. Délai minimum: 48h.</p>
+        </article>
+        <article class="service-card" data-tags="vegetarian">
+          <h3>Classic Event Buffet</h3>
+          <div class="service-meta">
+            <span>29$ / personne</span>
+            <span>Min 20 invités</span>
+          </div>
+          <p class="mini-note">Plats inclus: options végétariennes, grillades, accompagnements, desserts. Délai minimum: 72h.</p>
+        </article>
+        <article class="service-card" data-tags="vegan">
+          <h3>Vegan Express Catering</h3>
+          <div class="service-meta">
+            <span>26$ / personne</span>
+            <span>Min 10 invités</span>
+          </div>
+          <p class="mini-note">Plats inclus: wraps vegan, mezze, boissons. Idéal last-minute pro. Délai minimum: 24h.</p>
+        </article>
+      </section>
+
+      <form class="toolbar" id="restaurants-search-form">
+        <input id="restaurants-search-input" type="search" placeholder="Rechercher par nom, cuisine ou quartier..." data-i18n-placeholder="restaurants.searchPlaceholder" />
+        <button class="btn btn-dark" type="submit" data-i18n="restaurants.filter">Filtrer</button>
+      </form>
+
+      <p id="restaurants-status" class="subtle" style="margin-top: 14px" data-i18n="restaurants.loading">Chargement des restaurants...</p>
+      <section class="restaurants-grid" id="restaurants-list"></section>
+      <div class="load-more-wrap">
+        <button id="restaurants-load-more" class="btn btn-dark" type="button">Voir plus de restaurants</button>
+      </div>
+
+      <h2 style="margin-top: 30px" data-i18n="reviews.title">Avis clients</h2>
+      <section class="reviews-grid">
+        <article class="review-card">
+          <strong>Daniel M.</strong>
+          <p class="mini-note">"Le détail des prix par personne m'a aidé à gérer mon budget pour 40 invités."</p>
+        </article>
+        <article class="review-card">
+          <strong>Nadia R.</strong>
+          <p class="mini-note">"Réserver plusieurs services est simple et les conditions d'annulation sont claires."</p>
+        </article>
+        <article class="review-card">
+          <strong>Karen T.</strong>
+          <p class="mini-note">"Le filtre vegan/végétarien m'a fait gagner beaucoup de temps."</p>
+        </article>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

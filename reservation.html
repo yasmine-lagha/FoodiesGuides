@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FoodiesGuide | Réservation</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="reservation">
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <span class="brand-icon">🍴</span>
+        <span>
+          <strong>FoodiesGuide</strong>
+          <small data-i18n="brand.tagline">Trouve ton restaurant à Ottawa</small>
+        </span>
+      </a>
+      <div class="header-right">
+        <nav class="main-nav">
+          <a href="index.html" data-i18n="nav.home">Accueil</a>
+          <a href="restaurants.html" data-i18n="nav.menu">Menu</a>
+          <a href="contact.html" data-i18n="nav.contact">Contact Us</a>
+          <a href="reservation.html" class="active nav-cta" data-i18n="nav.orderNow">Order Now</a>
+        </nav>
+        <div class="lang-switch" id="lang-switcher">
+          <button type="button" data-lang="fr">FR</button>
+          <button type="button" data-lang="en">EN</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container section-space">
+      <h1 class="panel-title" style="margin-bottom: 0" data-i18n="reservation.title">Faire une réservation</h1>
+      <p id="reservation-restaurant-name" class="subtle" style="font-size: 1.8rem; margin: 0 0 20px"></p>
+
+      <section class="form-grid">
+        <form class="card" id="reservation-form">
+          <h2 data-i18n="reservation.yourInfo">Vos informations</h2>
+
+          <div class="field">
+            <label><span data-i18n="reservation.fullName">Nom complet</span> <span class="required">*</span></label>
+            <input name="fullName" type="text" placeholder="John Doe" required />
+          </div>
+
+          <div class="field">
+            <label><span data-i18n="reservation.email">Email</span> <span class="required">*</span></label>
+            <input name="email" type="email" placeholder="john@example.com" required />
+          </div>
+
+          <div class="field">
+            <label><span data-i18n="reservation.phone">Téléphone</span> <span class="required">*</span></label>
+            <input name="phone" type="tel" placeholder="(613) 555-0123" required />
+          </div>
+
+          <h2 data-i18n="reservation.details">Détails de la réservation</h2>
+
+          <div class="field">
+            <label><span data-i18n="reservation.date">Date</span> <span class="required">*</span></label>
+            <input name="date" type="date" required />
+          </div>
+
+          <div class="field">
+            <label><span data-i18n="reservation.time">Heure</span> <span class="required">*</span></label>
+            <select name="time" required>
+              <option value="" data-i18n="reservation.selectTime">Choisir une heure</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label data-i18n="reservation.availableSlots">Créneaux disponibles</label>
+            <div class="slot-grid" id="slot-grid"></div>
+            <p class="mini-note" data-i18n="reservation.slotLegend">Vert = disponible, jaune = limité, rouge = complet.</p>
+          </div>
+
+          <div class="field">
+            <label data-i18n="reservation.guests">Nombre de personnes</label>
+            <select name="guests">
+              <option>2 Guests</option>
+              <option>3 Guests</option>
+              <option>4 Guests</option>
+              <option>5 Guests</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label data-i18n="reservation.specialRequests">Demandes spéciales (optionnel)</label>
+            <textarea name="specialRequests" placeholder="Restrictions alimentaires, allergies ou occasion spéciale..."></textarea>
+          </div>
+
+          <div class="estimate-box">
+            <div class="info-label" data-i18n="reservation.estimateLabel">Estimation automatique</div>
+            <div id="reservation-estimate">$0</div>
+            <p class="mini-note" data-i18n="reservation.estimateNote">Calculé selon le service, le nombre de personnes et le créneau.</p>
+          </div>
+
+          <button class="btn btn-dark btn-full" type="submit" data-i18n="reservation.confirm">Confirmer la réservation</button>
+        </form>
+
+        <aside class="card summary-box">
+          <h2 data-i18n="reservation.summary">Résumé</h2>
+
+          <div class="info-block">
+            <div class="info-label" data-i18n="reservation.restaurant">Restaurant</div>
+            <div id="summary-restaurant"></div>
+          </div>
+
+          <div class="info-block">
+            <div class="info-label" data-i18n="reservation.cuisine">Cuisine</div>
+            <div id="summary-cuisine"></div>
+          </div>
+
+          <div class="info-block">
+            <div class="info-label" data-i18n="reservation.address">Address</div>
+            <div id="summary-address"></div>
+          </div>
+
+          <div class="info-block">
+            <div class="info-label" data-i18n="reservation.guestsLabel">Guests</div>
+            <div>2 Guests</div>
+          </div>
+
+          <div class="note" style="margin-top: 36px">
+            <strong data-i18n="reservation.note">Note:</strong>
+            <span data-i18n="reservation.noteBody"> Arrivez 10 minutes en avance. Contactez le restaurant pour annuler ou modifier.</span>
+          </div>
+        </aside>
+      </section>
+    </main>
+    <div class="sticky-reserve">
+      <button class="btn btn-dark btn-full" type="button" id="sticky-reserve-btn" data-i18n="nav.orderNow">Order Now</button>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>

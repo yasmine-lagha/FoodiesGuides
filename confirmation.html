@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FoodiesGuide | Confirmation</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="confirmation">
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <span class="brand-icon">🍴</span>
+        <span>
+          <strong>FoodiesGuide</strong>
+          <small data-i18n="brand.tagline">Trouve ton restaurant à Ottawa</small>
+        </span>
+      </a>
+      <div class="header-right">
+        <nav class="main-nav">
+          <a href="index.html" data-i18n="nav.home">Accueil</a>
+          <a href="restaurants.html" data-i18n="nav.menu">Menu</a>
+          <a href="contact.html" data-i18n="nav.contact">Contact Us</a>
+          <a href="reservation.html" class="active nav-cta" data-i18n="nav.orderNow">Order Now</a>
+        </nav>
+        <div class="lang-switch" id="lang-switcher">
+          <button type="button" data-lang="fr">FR</button>
+          <button type="button" data-lang="en">EN</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="confirmation-page">
+      <h1 class="confirm-title" data-i18n="confirmation.title">Réservation confirmée !</h1>
+      <p class="confirm-sub"><span data-i18n="confirmation.emailSent">Un email de confirmation a été envoyé à</span> <span id="confirmation-email">votre email</span></p>
+
+      <section class="card confirm-card">
+        <h2 data-i18n="confirmation.details">Détails de la réservation</h2>
+
+        <h3 id="confirmation-restaurant" style="margin-top: 30px; margin-bottom: 0">-</h3>
+        <p id="confirmation-cuisine" class="subtle" style="margin-top: 4px">-</p>
+
+        <div class="list-grid" style="margin: 10px 0 18px">
+          <div>
+            <div class="info-label" data-i18n="reservation.date">Date</div>
+            <div id="confirmation-date">-</div>
+          </div>
+          <div>
+            <div class="info-label" data-i18n="reservation.time">Heure</div>
+            <div id="confirmation-time">-</div>
+          </div>
+          <div>
+            <div class="info-label" data-i18n="confirmation.guestCount">Nombre de personnes</div>
+            <div id="confirmation-guests">-</div>
+          </div>
+        </div>
+
+        <div class="info-block">
+          <div class="info-label" data-i18n="confirmation.reservationUnder">Réservation au nom de</div>
+          <div id="confirmation-name">-</div>
+          <div id="confirmation-phone">-</div>
+        </div>
+
+        <div class="info-block">
+          <div class="info-label" data-i18n="confirmation.specialRequests">Demandes spéciales</div>
+          <div id="confirmation-requests">Aucune</div>
+        </div>
+
+        <hr />
+
+        <h3 data-i18n="confirmation.restaurantContact">Contact du restaurant</h3>
+        <p id="confirmation-address" class="subtle" style="margin: 0 0 6px">Ottawa, ON</p>
+        <a id="confirmation-contact-link" class="link-blue" href="#"><span id="confirmation-contact-phone">N/A</span></a>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>

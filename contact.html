@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FoodiesGuide | Contact</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <span class="brand-icon">🍴</span>
+        <span>
+          <strong>FoodiesGuide</strong>
+          <small data-i18n="brand.tagline">Trouve ton restaurant à Ottawa</small>
+        </span>
+      </a>
+      <div class="header-right">
+        <nav class="main-nav">
+          <a href="index.html" data-i18n="nav.home">Accueil</a>
+          <a href="restaurants.html" data-i18n="nav.menu">Menu</a>
+          <a href="contact.html" class="active" data-i18n="nav.contact">Contact Us</a>
+          <a href="reservation.html" class="nav-cta" data-i18n="nav.orderNow">Order Now</a>
+        </nav>
+        <div class="lang-switch" id="lang-switcher">
+          <button type="button" data-lang="fr">FR</button>
+          <button type="button" data-lang="en">EN</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container section-space">
+      <h1 class="section-title" data-i18n="contact.title">Contact & FAQ</h1>
+      <p class="subtle" style="text-align:center" data-i18n="contact.subtitle">Informations claires pour réserver sans stress.</p>
+
+      <section class="cards-grid" style="grid-template-columns: repeat(2, minmax(0, 1fr)); margin-bottom: 16px;">
+        <article class="card">
+          <h3 data-i18n="contact.forDaniel">Pour Daniel (budget + grand groupe)</h3>
+          <p class="mini-note" data-i18n="contact.danielText">Demandez un devis personnalisé pour 20+ invités et téléchargez notre menu détaillé (plats, portions, délais).</p>
+          <a class="link-blue" href="#" data-i18n="contact.downloadMenu">Télécharger le menu PDF</a>
+        </article>
+        <article class="card">
+          <h3 data-i18n="contact.forNadia">Pour Nadia (clarté + simplicité)</h3>
+          <p class="mini-note" data-i18n="contact.nadiaText">Réservez plusieurs services consécutifs et consultez clairement les règles d'annulation.</p>
+          <p class="mini-note"><strong data-i18n="contact.cancelPolicy">Politique d'annulation:</strong> <span data-i18n="contact.cancelPolicyBody">annulation gratuite jusqu'à 24h avant.</span></p>
+        </article>
+      </section>
+
+      <section class="card">
+        <h3>FAQ</h3>
+        <p><strong data-i18n="faq.q1">Quel est le délai minimum de réservation ?</strong><br /><span class="subtle" data-i18n="faq.a1">Selon le service: de 24h à 72h. L'information est affichée sur chaque package.</span></p>
+        <p><strong data-i18n="faq.q2">Que se passe-t-il en cas de retard ?</strong><br /><span class="subtle" data-i18n="faq.a2">Un retard de 15 minutes est toléré. Au-delà, le créneau peut être réduit.</span></p>
+        <p><strong data-i18n="faq.q3">Puis-je réserver plusieurs services à la suite ?</strong><br /><span class="subtle" data-i18n="faq.a3">Oui, indiquez-le dans les demandes spéciales ou contactez notre équipe.</span></p>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

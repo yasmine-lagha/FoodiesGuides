@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FoodiesGuide | Restaurant</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <span class="brand-icon">🍴</span>
+        <span>
+          <strong>FoodiesGuide</strong>
+          <small data-i18n="brand.tagline">Trouve ton restaurant à Ottawa</small>
+        </span>
+      </a>
+      <div class="header-right">
+        <nav class="main-nav">
+          <a href="index.html" data-i18n="nav.home">Accueil</a>
+          <a href="restaurants.html" class="active" data-i18n="nav.menu">Menu</a>
+          <a href="contact.html" data-i18n="nav.contact">Contact Us</a>
+          <a href="reservation.html" class="nav-cta" data-i18n="nav.orderNow">Order Now</a>
+        </nav>
+        <div class="lang-switch" id="lang-switcher">
+          <button type="button" data-lang="fr">FR</button>
+          <button type="button" data-lang="en">EN</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container section-space" id="restaurant-details-page">
+      <img class="cover" id="restaurant-cover" src="" alt="Restaurant" />
+
+      <div class="two-col" style="margin-top: 20px">
+        <section>
+          <div class="meta-row">
+            <div>
+              <h1 id="restaurant-name" style="margin: 0 0 2px"></h1>
+              <p id="restaurant-cuisine" class="subtle" style="margin: 0 0 10px"></p>
+              <div id="restaurant-tags"></div>
+            </div>
+            <div class="rating" id="restaurant-rating"></div>
+          </div>
+
+          <div class="stack" style="margin-top: 18px">
+            <article class="card">
+              <h3 data-i18n="restaurant.about">About</h3>
+              <p id="restaurant-about" class="subtle"></p>
+            </article>
+
+            <article class="card">
+              <h3 data-i18n="restaurant.features">Features & Amenities</h3>
+              <div class="list-grid" id="restaurant-amenities"></div>
+            </article>
+          </div>
+        </section>
+
+        <aside class="card info-card">
+          <h3 data-i18n="restaurant.info">Restaurant Info</h3>
+
+          <div class="info-block">
+            <div class="info-label" data-i18n="restaurant.address">Address</div>
+            <div id="restaurant-address"></div>
+            <a id="restaurant-map-link" class="link-blue" href="#" target="_blank" rel="noopener" data-i18n="restaurant.viewMap">View on map</a>
+          </div>
+
+          <div class="info-block">
+            <div class="info-label" data-i18n="restaurant.phone">Phone</div>
+            <a id="restaurant-phone-link" class="link-blue" href="#"><span id="restaurant-phone"></span></a>
+          </div>
+
+          <div class="info-block">
+            <div class="info-label" data-i18n="restaurant.hours">Hours</div>
+            <div id="restaurant-hours"></div>
+          </div>
+
+          <div class="info-block">
+            <div class="info-label" data-i18n="restaurant.priceRange">Price Range</div>
+            <div id="restaurant-price"></div>
+          </div>
+
+          <a class="btn btn-dark btn-full" id="reservation-link" href="reservation.html" data-i18n="restaurant.reserve">Make a Reservation</a>
+
+          <div class="note" style="margin-top: 14px">
+            <strong data-i18n="restaurant.newToOttawa">New to Ottawa?</strong>
+            <span data-i18n="restaurant.noteBody"> This restaurant offers clear dietary labeling and welcoming service for all guests.</span>
+          </div>
+          <p class="mini-note" data-i18n="restaurant.minLeadTime">Délai minimum de réservation: 24h.</p>
+        </aside>
+      </div>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
